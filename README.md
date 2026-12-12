@@ -144,7 +144,7 @@ jupyter notebook notebooks/mobility_and_economy_latam.ipynb
 ## 👤 Autor
 
 **TU NOMBRE**
-📧 tu.correo@ejemplo.com · 💼 [LinkedIn](https://linkedin.com/in/TU_PERFIL) · 🐙 [GitHub](https://github.com/TU_USUARIO)
+📧 jjrendone2054@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/jose-rendon-3486a743a/) · 🐙 [GitHub](https://github.com/jose-rendon-e)
 
 ## 📄 Licencia
 
